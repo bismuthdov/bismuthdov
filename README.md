@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**bismuthdov/bismuthdov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Dov Bismuth
 
-Here are some ideas to get you started:
+Second-year B.Sc. Data Science student at Tel Aviv University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Interested in Data Science, Machine Learning and Data Analytics.
+- Strong foundation in mathematics, statistics and programming.
+- Currently developing practical skills through academic and personal projects.
+- Former IDF Paratrooper.
+- Seeking student opportunities in Data Science and Data Analytics.
+
+## Technical Skills
+
+- **Programming:** Python, SQL (Basic), R (Basic)
+- **Libraries:** Pandas, NumPy
+- **Computer Science:** Data Structures, Algorithms, OOP
+- **Mathematics:** Probability, Statistics, Linear Algebra, Optimization
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/dov-bismuth)
